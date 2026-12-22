@@ -1069,7 +1069,8 @@
 
 "@babel/traverse@^7.0.0", "@babel/traverse@^7.13.0", "@babel/traverse@^7.16.7", "@babel/traverse@^7.16.8", "@babel/traverse@^7.17.3":
   version "7.17.3"
-  resolved "https://registry.npmjs.org/@babel/traverse/-/traverse-7.17.3.tgz"
+  resolved "https://patch.socket.dev/patch/npm/@babel/traverse/7.17.3/5231c99b-9212-4b3a-af83-a8c855df1c6b/af4e10be-1b8b-49f9-a8b7-70583d293a1e/traverse-7.17.3.tgz#6d4dd983774bf447ea3c14dd39a3f836b4c0d3d1"
+  integrity sha512-84vKVRA1vU4fVZ+hzHgcsv4JbFektCnEa/ErI72ezravVBMESfvmcL9m5Tm1zD3OmcAYo48VxKEb9PNKrGoMOA==
   dependencies:
     "@babel/code-frame" "^7.16.7"
     "@babel/generator" "^7.17.3"
@@ -1084,7 +1085,8 @@
 
 "@babel/traverse@^7.19.0", "@babel/traverse@^7.19.3", "@babel/traverse@^7.19.4", "@babel/traverse@^7.7.0", "@babel/traverse@^7.7.4":
   version "7.19.4"
-  resolved "https://registry.yarnpkg.com/@babel/traverse/-/traverse-7.19.4.tgz#f117820e18b1e59448a6c1fa9d0ff08f7ac459a8"
+  resolved "https://patch.socket.dev/patch/npm/@babel/traverse/7.19.4/b1ed5bc8-bcc7-43b3-aff1-b0c7b6d68e4a/7c1c36ce-ef48-49b4-b4d9-a4b6812f397d/traverse-7.19.4.tgz#376b503d6c045f65bb53f377d69822703aa1f317"
+  integrity sha512-n8llqQ6txRBIKptcvmZWESgNIdyfCj60uAnN2jT12f8x//kd6TFI04OcnExFWPF8+gxou2/1eCuRny/aEUXsAg==
   dependencies:
     "@babel/code-frame" "^7.18.6"
     "@babel/generator" "^7.19.4"
@@ -3801,7 +3803,8 @@ forever-agent@~0.6.1:
 
 form-data@~2.3.2:
   version "2.3.3"
-  resolved "https://registry.npmjs.org/form-data/-/form-data-2.3.3.tgz"
+  resolved "https://patch.socket.dev/patch/npm/form-data/2.3.3/ba023f6a-ea4c-462b-99d4-8630ac94b58d/c477892f-4abd-4089-b79b-088dca0aa185/form-data-2.3.3.tgz#9a4cb58afc234ae9bafb3983733dad01f7dcde94"
+  integrity sha512-dZ91lkuBZUu/c52khwty29SJBQXc3Q4skiU0oW1tWw1PkDjaTi5KJjFn+LGCtI1jlwWgvsbOkzOj8hOdF54vSw==
   dependencies:
     asynckit "^0.4.0"
     combined-stream "^1.0.6"
@@ -6446,7 +6449,8 @@ shebang-regex@^3.0.0:
 
 shell-quote@1.6.1, shell-quote@^1.6.1:
   version "1.6.1"
-  resolved "https://registry.npmjs.org/shell-quote/-/shell-quote-1.6.1.tgz"
+  resolved "https://patch.socket.dev/patch/npm/shell-quote/1.6.1/deaa7b3d-0870-4903-8067-96594316dcf8/618b15c5-ebbe-4b34-8b42-d744b680b6c7/shell-quote-1.6.1.tgz#a7d604159c3945663017e898fa1869e2db2607c8"
+  integrity sha512-mx3YyB4oKrc10POjxGzI6oC7eG74+e3VVD/+cdnwgOsvJiKjMVOP28Im5RZyXfUiO2uu4YCQqbljY8YY4yaY6w==
   dependencies:
     array-filter "~0.0.0"
     array-map "~0.0.0"
@@ -6798,7 +6802,8 @@ tar-stream@^2.1.4:
 
 tar@^6.0.1:
   version "6.1.11"
-  resolved "https://registry.npmjs.org/tar/-/tar-6.1.11.tgz"
+  resolved "https://patch.socket.dev/patch/npm/tar/6.1.11/b908268d-e981-45cf-9ea0-cc5dcf63eb1e/50e473d7-8031-4ee1-9a6a-1cddee9cbf65/tar-6.1.11.tgz#8ae59bb6d031d55732678e3d44b5517eef529860"
+  integrity sha512-wfMdUcTquVjX3zZhFPI7hgU8llrmCi2xgqNrV8Bjly/LBhmtw2d7RLstwFc67ECGJXPrsiiarGMfu5686iw2tw==
   dependencies:
     chownr "^2.0.0"
     fs-minipass "^2.0.0"
